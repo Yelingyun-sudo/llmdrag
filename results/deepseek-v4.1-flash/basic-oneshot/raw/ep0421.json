@@ -1,0 +1,182 @@
+{
+ "episode_index": 421,
+ "domain": "powerpoint",
+ "task": "Rotate center Title TextBox_0 starting with 'Product overview' clockwise by 90.0 degrees.",
+ "gt_start": [
+  1110.0,
+  469.0
+ ],
+ "gt_end": [
+  1249.0,
+  384.0
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   1110.0,
+   469.0
+  ],
+  [
+   1.0,
+   1110.0,
+   469.0
+  ],
+  [
+   1.0,
+   1098.0,
+   233.0
+  ],
+  [
+   1.0,
+   1105.0,
+   233.0
+  ],
+  [
+   1.0,
+   1121.0,
+   234.0
+  ],
+  [
+   1.0,
+   1129.0,
+   236.0
+  ],
+  [
+   1.0,
+   1144.0,
+   240.0
+  ],
+  [
+   1.0,
+   1159.0,
+   246.0
+  ],
+  [
+   1.0,
+   1173.0,
+   253.0
+  ],
+  [
+   1.0,
+   1180.0,
+   257.0
+  ],
+  [
+   1.0,
+   1193.0,
+   266.0
+  ],
+  [
+   1.0,
+   1204.0,
+   277.0
+  ],
+  [
+   1.0,
+   1215.0,
+   288.0
+  ],
+  [
+   1.0,
+   1220.0,
+   295.0
+  ],
+  [
+   1.0,
+   1228.0,
+   308.0
+  ],
+  [
+   1.0,
+   1235.0,
+   322.0
+  ],
+  [
+   1.0,
+   1241.0,
+   337.0
+  ],
+  [
+   1.0,
+   1243.0,
+   344.0
+  ],
+  [
+   1.0,
+   1247.0,
+   360.0
+  ],
+  [
+   1.0,
+   1248.0,
+   376.0
+  ],
+  [
+   0.0,
+   1249.0,
+   384.0
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:48:36",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": true,
+ "endpoint_err_px": 5.0,
+ "start_err_px": 244.35,
+ "pred_start": [
+  1097.0,
+  225.0
+ ],
+ "pred_end": [
+  1253.0,
+  381.0
+ ],
+ "pred_path_ate_px": 6.4,
+ "pred_points": [
+  [
+   1097.0,
+   225.0
+  ],
+  [
+   1175.0,
+   246.0
+  ],
+  [
+   1232.0,
+   303.0
+  ],
+  [
+   1253.0,
+   381.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\": \"drag\", \"points\": [[1097, 225], [1175, 246], [1232, 303], [1253, 381]]}",
+ "latency_s": 9.04,
+ "usage": {
+  "prompt_tokens": 1225,
+  "total_tokens": 1870,
+  "completion_tokens": 645,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 257
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 605,
+   "text_tokens": 39
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 9.0
+}

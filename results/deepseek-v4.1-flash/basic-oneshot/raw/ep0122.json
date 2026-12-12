@@ -1,0 +1,169 @@
+{
+ "episode_index": 122,
+ "domain": "premiere",
+ "task": "drag clip \"Rocket_002\" on Video Track V1 to Video Track V1, at 00:00:30:00",
+ "gt_start": [
+  1078.0,
+  879.0
+ ],
+ "gt_end": [
+  1196.0,
+  879.0
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   1078.0,
+   879.0
+  ],
+  [
+   1.0,
+   1086.0,
+   878.0
+  ],
+  [
+   1.0,
+   1093.0,
+   878.0
+  ],
+  [
+   1.0,
+   1102.0,
+   878.0
+  ],
+  [
+   1.0,
+   1112.0,
+   878.0
+  ],
+  [
+   1.0,
+   1119.0,
+   878.0
+  ],
+  [
+   1.0,
+   1127.0,
+   878.0
+  ],
+  [
+   1.0,
+   1134.0,
+   878.0
+  ],
+  [
+   1.0,
+   1140.0,
+   878.0
+  ],
+  [
+   1.0,
+   1145.0,
+   878.0
+  ],
+  [
+   1.0,
+   1151.0,
+   878.0
+  ],
+  [
+   1.0,
+   1156.0,
+   878.0
+  ],
+  [
+   1.0,
+   1162.0,
+   878.0
+  ],
+  [
+   1.0,
+   1167.0,
+   878.0
+  ],
+  [
+   1.0,
+   1173.0,
+   878.0
+  ],
+  [
+   1.0,
+   1178.0,
+   878.0
+  ],
+  [
+   1.0,
+   1183.0,
+   878.0
+  ],
+  [
+   1.0,
+   1191.0,
+   878.0
+  ],
+  [
+   1.0,
+   1196.0,
+   879.0
+  ],
+  [
+   0.0,
+   1196.0,
+   879.0
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:31:25",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": false,
+ "endpoint_err_px": 35.78,
+ "start_err_px": 32.14,
+ "pred_start": [
+  1075.0,
+  847.0
+ ],
+ "pred_end": [
+  1212.0,
+  847.0
+ ],
+ "pred_path_ate_px": 33.95,
+ "pred_points": [
+  [
+   1075.0,
+   847.0
+  ],
+  [
+   1212.0,
+   847.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\": \"drag\", \"points\": [[1075, 847], [1212, 847]]}",
+ "latency_s": 15.27,
+ "usage": {
+  "prompt_tokens": 1232,
+  "total_tokens": 3619,
+  "completion_tokens": 2387,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 264
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2361,
+   "text_tokens": 25
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 15.3
+}

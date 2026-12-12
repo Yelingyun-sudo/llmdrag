@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 日志（控制台日志副本，可由重跑生成）
+*.log
+
+# 大体量派生可视化（99 张 1920x1080 叠加截图，~43MB，由 run_eval.py 重新生成；
+# 且底图来自数据集，避免再分发）
+results/**/overlays/
+
+# 本地临时
+.DS_Store

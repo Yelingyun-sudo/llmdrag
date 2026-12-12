@@ -1,0 +1,174 @@
+{
+ "episode_index": 406,
+ "domain": "powerpoint",
+ "task": "Resize center A close-up of a network_0 by dragging its bottom right corner to shrink it to 0.60 times its original size.",
+ "gt_start": [
+  1368.0,
+  521.0
+ ],
+ "gt_end": [
+  1418.0,
+  569.0
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   1368.0,
+   521.0
+  ],
+  [
+   1.0,
+   1368.0,
+   521.0
+  ],
+  [
+   1.0,
+   1368.0,
+   521.0
+  ],
+  [
+   1.0,
+   1606.0,
+   762.0
+  ],
+  [
+   1.0,
+   1418.0,
+   569.0
+  ],
+  [
+   1.0,
+   1418.0,
+   569.0
+  ],
+  [
+   1.0,
+   1606.0,
+   762.0
+  ],
+  [
+   1.0,
+   1587.199951171875,
+   742.7000122070312
+  ],
+  [
+   1.0,
+   1568.4000244140625,
+   723.4000244140625
+  ],
+  [
+   1.0,
+   1568.4000244140625,
+   723.4000244140625
+  ],
+  [
+   1.0,
+   1549.5999755859375,
+   704.0999755859375
+  ],
+  [
+   1.0,
+   1530.800048828125,
+   684.7999877929688
+  ],
+  [
+   1.0,
+   1512.0,
+   665.5
+  ],
+  [
+   1.0,
+   1512.0,
+   665.5
+  ],
+  [
+   1.0,
+   1493.199951171875,
+   646.2000122070312
+  ],
+  [
+   1.0,
+   1474.4000244140625,
+   626.9000244140625
+  ],
+  [
+   1.0,
+   1455.5999755859375,
+   607.5999755859375
+  ],
+  [
+   1.0,
+   1455.5999755859375,
+   607.5999755859375
+  ],
+  [
+   1.0,
+   1436.800048828125,
+   588.2999877929688
+  ],
+  [
+   1.0,
+   1418.0,
+   569.0
+  ],
+  [
+   0.0,
+   1418.0,
+   569.0
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:48:08",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": true,
+ "endpoint_err_px": 5.1,
+ "start_err_px": 335.18,
+ "pred_start": [
+  1607.0,
+  756.0
+ ],
+ "pred_end": [
+  1417.0,
+  564.0
+ ],
+ "pred_path_ate_px": 4.78,
+ "pred_points": [
+  [
+   1607.0,
+   756.0
+  ],
+  [
+   1417.0,
+   564.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\": \"drag\", \"points\": [[1607, 756], [1417, 564]]}",
+ "latency_s": 10.2,
+ "usage": {
+  "prompt_tokens": 1233,
+  "total_tokens": 1718,
+  "completion_tokens": 485,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 265
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 459,
+   "text_tokens": 25
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 10.2
+}

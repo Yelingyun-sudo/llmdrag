@@ -1,0 +1,178 @@
+{
+ "episode_index": 67,
+ "domain": "desktop",
+ "task": "drag Draft.xlsx to WorkDocs",
+ "gt_start": [
+  1406.0,
+  949.0
+ ],
+ "gt_end": [
+  1026.0,
+  949.0
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   1406.0,
+   949.0
+  ],
+  [
+   1.0,
+   1387.0,
+   949.0
+  ],
+  [
+   1.0,
+   1368.0,
+   949.0
+  ],
+  [
+   1.0,
+   1349.0,
+   949.0
+  ],
+  [
+   1.0,
+   1330.0,
+   949.0
+  ],
+  [
+   1.0,
+   1311.0,
+   949.0
+  ],
+  [
+   1.0,
+   1292.0,
+   949.0
+  ],
+  [
+   1.0,
+   1273.0,
+   949.0
+  ],
+  [
+   1.0,
+   1254.0,
+   949.0
+  ],
+  [
+   1.0,
+   1235.0,
+   949.0
+  ],
+  [
+   1.0,
+   1216.0,
+   949.0
+  ],
+  [
+   1.0,
+   1197.0,
+   949.0
+  ],
+  [
+   1.0,
+   1178.0,
+   949.0
+  ],
+  [
+   1.0,
+   1159.0,
+   949.0
+  ],
+  [
+   1.0,
+   1140.0,
+   949.0
+  ],
+  [
+   1.0,
+   1121.0,
+   949.0
+  ],
+  [
+   1.0,
+   1102.0,
+   949.0
+  ],
+  [
+   1.0,
+   1083.0,
+   949.0
+  ],
+  [
+   1.0,
+   1064.0,
+   949.0
+  ],
+  [
+   1.0,
+   1026.0,
+   949.0
+  ],
+  [
+   0.0,
+   1026.0,
+   949.0
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:28:43",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": true,
+ "endpoint_err_px": 2.24,
+ "start_err_px": 94.64,
+ "pred_start": [
+  1312.0,
+  960.0
+ ],
+ "pred_end": [
+  1025.0,
+  947.0
+ ],
+ "pred_path_ate_px": 6.41,
+ "pred_points": [
+  [
+   1312.0,
+   960.0
+  ],
+  [
+   1150.0,
+   955.0
+  ],
+  [
+   1025.0,
+   947.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\": \"drag\", \"points\": [[1312, 960], [1150, 955], [1025, 947]]}",
+ "latency_s": 7.58,
+ "usage": {
+  "prompt_tokens": 1211,
+  "total_tokens": 1284,
+  "completion_tokens": 73,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 243
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 40,
+   "text_tokens": 32
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 7.6
+}

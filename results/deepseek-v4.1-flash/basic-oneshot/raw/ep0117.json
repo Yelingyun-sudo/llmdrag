@@ -1,0 +1,169 @@
+{
+ "episode_index": 117,
+ "domain": "premiere",
+ "task": "drag \"Effects\" panel to the left of \"Program: Sequence\" panel",
+ "gt_start": [
+  1637.0,
+  101.0
+ ],
+ "gt_end": [
+  669.0,
+  347.0
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   1637.0,
+   101.0
+  ],
+  [
+   1.0,
+   1609.0,
+   123.0
+  ],
+  [
+   1.0,
+   1564.0,
+   148.0
+  ],
+  [
+   1.0,
+   1493.0,
+   178.0
+  ],
+  [
+   1.0,
+   1403.0,
+   208.0
+  ],
+  [
+   1.0,
+   1315.0,
+   229.0
+  ],
+  [
+   1.0,
+   1217.0,
+   249.0
+  ],
+  [
+   1.0,
+   1109.0,
+   268.0
+  ],
+  [
+   1.0,
+   1032.0,
+   285.0
+  ],
+  [
+   1.0,
+   966.0,
+   300.0
+  ],
+  [
+   1.0,
+   914.0,
+   311.0
+  ],
+  [
+   1.0,
+   870.0,
+   320.0
+  ],
+  [
+   1.0,
+   823.0,
+   326.0
+  ],
+  [
+   1.0,
+   795.0,
+   330.0
+  ],
+  [
+   1.0,
+   769.0,
+   333.0
+  ],
+  [
+   1.0,
+   725.0,
+   338.0
+  ],
+  [
+   1.0,
+   700.0,
+   341.0
+  ],
+  [
+   1.0,
+   683.0,
+   344.0
+  ],
+  [
+   1.0,
+   669.0,
+   347.0
+  ],
+  [
+   0.0,
+   669.0,
+   347.0
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:31:17",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": false,
+ "endpoint_err_px": 253.39,
+ "start_err_px": 10.63,
+ "pred_start": [
+  1629.0,
+  94.0
+ ],
+ "pred_end": [
+  655.0,
+  94.0
+ ],
+ "pred_path_ate_px": 130.75,
+ "pred_points": [
+  [
+   1629.0,
+   94.0
+  ],
+  [
+   655.0,
+   94.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\": \"drag\", \"points\": [[1629, 94], [655, 94]]}",
+ "latency_s": 7.53,
+ "usage": {
+  "prompt_tokens": 1219,
+  "total_tokens": 1330,
+  "completion_tokens": 111,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 251
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 86,
+   "text_tokens": 24
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 7.5
+}

@@ -1,0 +1,104 @@
+{
+ "overall": {
+  "n": 100,
+  "n_ok": 99,
+  "success": 45,
+  "success_rate": 45.45,
+  "err_mean": 204.56,
+  "err_median": 23.54,
+  "err_p90": 628.11,
+  "start_err_mean": 139.96,
+  "avg_latency_s": 17.34,
+  "failure_modes": {
+   "success": 45,
+   "endpoint_miss": 54,
+   "refusal": 1
+  }
+ },
+ "per_domain": {
+  "captcha": {
+   "n": 20,
+   "n_ok": 20,
+   "success": 9,
+   "success_rate": 45.0,
+   "err_mean": 173.52,
+   "err_median": 87.89,
+   "err_p90": 288.97,
+   "start_err_mean": 61.46,
+   "avg_latency_s": 19.81,
+   "failure_modes": {
+    "success": 9,
+    "endpoint_miss": 11
+   }
+  },
+  "desktop": {
+   "n": 20,
+   "n_ok": 20,
+   "success": 16,
+   "success_rate": 80.0,
+   "err_mean": 13.66,
+   "err_median": 14.18,
+   "err_p90": 22.0,
+   "start_err_mean": 18.77,
+   "avg_latency_s": 9.76,
+   "failure_modes": {
+    "success": 16,
+    "endpoint_miss": 4
+   }
+  },
+  "handwriting": {
+   "n": 20,
+   "n_ok": 20,
+   "success": 0,
+   "success_rate": 0.0,
+   "err_mean": 528.03,
+   "err_median": 529.41,
+   "err_p90": 861.79,
+   "start_err_mean": 153.82,
+   "avg_latency_s": 20.85,
+   "failure_modes": {
+    "endpoint_miss": 20
+   }
+  },
+  "powerpoint": {
+   "n": 20,
+   "n_ok": 20,
+   "success": 17,
+   "success_rate": 85.0,
+   "err_mean": 51.34,
+   "err_median": 6.67,
+   "err_p90": 37.01,
+   "start_err_mean": 257.68,
+   "avg_latency_s": 12.49,
+   "failure_modes": {
+    "success": 17,
+    "endpoint_miss": 3
+   }
+  },
+  "premiere": {
+   "n": 20,
+   "n_ok": 19,
+   "success": 3,
+   "success_rate": 15.79,
+   "err_mean": 258.98,
+   "err_median": 73.54,
+   "err_p90": 898.05,
+   "start_err_mean": 211.66,
+   "avg_latency_s": 23.81,
+   "failure_modes": {
+    "endpoint_miss": 16,
+    "success": 3,
+    "refusal": 1
+   }
+  }
+ },
+ "n_scored": 99,
+ "n_records": 100,
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "threshold_px": 20.0,
+ "mock": false,
+ "n_cached": 6,
+ "n_api_error": 0
+}

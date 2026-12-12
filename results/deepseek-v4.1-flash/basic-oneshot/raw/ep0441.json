@@ -1,0 +1,174 @@
+{
+ "episode_index": 441,
+ "domain": "powerpoint",
+ "task": "Resize top-center Title TextBox_0 starting with 'Speaking engagement metri...' by dragging its left border to make it narrower by scaling its width to 0.80 times its original.",
+ "gt_start": [
+  969.0,
+  362.0
+ ],
+ "gt_end": [
+  819.5999755859375,
+  316.0
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   969.0,
+   362.0
+  ],
+  [
+   1.0,
+   969.0,
+   362.0
+  ],
+  [
+   1.0,
+   969.0,
+   362.0
+  ],
+  [
+   1.0,
+   657.0,
+   316.0
+  ],
+  [
+   1.0,
+   819.5999755859375,
+   316.0
+  ],
+  [
+   1.0,
+   819.5999755859375,
+   316.0
+  ],
+  [
+   1.0,
+   657.0,
+   316.0
+  ],
+  [
+   1.0,
+   673.260009765625,
+   316.0
+  ],
+  [
+   1.0,
+   689.52001953125,
+   316.0
+  ],
+  [
+   1.0,
+   689.52001953125,
+   316.0
+  ],
+  [
+   1.0,
+   705.780029296875,
+   316.0
+  ],
+  [
+   1.0,
+   722.0399780273438,
+   316.0
+  ],
+  [
+   1.0,
+   738.2999877929688,
+   316.0
+  ],
+  [
+   1.0,
+   738.2999877929688,
+   316.0
+  ],
+  [
+   1.0,
+   754.5599975585938,
+   316.0
+  ],
+  [
+   1.0,
+   770.8200073242188,
+   316.0
+  ],
+  [
+   1.0,
+   787.0800170898438,
+   316.0
+  ],
+  [
+   1.0,
+   787.0800170898438,
+   316.0
+  ],
+  [
+   1.0,
+   803.3400268554688,
+   316.0
+  ],
+  [
+   1.0,
+   819.5999755859375,
+   316.0
+  ],
+  [
+   0.0,
+   819.5999755859375,
+   316.0
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:49:23",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": true,
+ "endpoint_err_px": 5.02,
+ "start_err_px": 317.13,
+ "pred_start": [
+  656.0,
+  311.0
+ ],
+ "pred_end": [
+  820.0,
+  311.0
+ ],
+ "pred_path_ate_px": 5.06,
+ "pred_points": [
+  [
+   656.0,
+   311.0
+  ],
+  [
+   820.0,
+   311.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\":\"drag\",\"points\":[[656,311],[820,311]]}",
+ "latency_s": 10.68,
+ "usage": {
+  "prompt_tokens": 1242,
+  "total_tokens": 2100,
+  "completion_tokens": 858,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 274
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 839,
+   "text_tokens": 18
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 10.7
+}

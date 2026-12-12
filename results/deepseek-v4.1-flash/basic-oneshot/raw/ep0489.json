@@ -1,0 +1,174 @@
+{
+ "episode_index": 489,
+ "domain": "premiere",
+ "task": "Drag Linear Wipe under Effects\\Video Effects\\Transition\\ into Clock shakes.mp4",
+ "gt_start": [
+  1674.75,
+  439.5
+ ],
+ "gt_end": [
+  703.5,
+  847.5
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   1674.75,
+   439.5
+  ],
+  [
+   1.0,
+   1648.5,
+   450.0
+  ],
+  [
+   1.0,
+   1611.75,
+   465.75
+  ],
+  [
+   1.0,
+   1526.25,
+   500.25
+  ],
+  [
+   1.0,
+   1454.25,
+   531.0
+  ],
+  [
+   1.0,
+   1397.25,
+   556.5
+  ],
+  [
+   1.0,
+   1353.75,
+   574.5
+  ],
+  [
+   1.0,
+   1293.0,
+   599.25
+  ],
+  [
+   1.0,
+   1182.0,
+   642.0
+  ],
+  [
+   1.0,
+   1137.0,
+   657.75
+  ],
+  [
+   1.0,
+   1098.75,
+   672.75
+  ],
+  [
+   1.0,
+   1055.25,
+   690.75
+  ],
+  [
+   1.0,
+   990.0,
+   717.75
+  ],
+  [
+   1.0,
+   906.75,
+   752.25
+  ],
+  [
+   1.0,
+   856.5,
+   775.5
+  ],
+  [
+   1.0,
+   833.25,
+   786.75
+  ],
+  [
+   1.0,
+   801.75,
+   801.0
+  ],
+  [
+   1.0,
+   765.75,
+   816.0
+  ],
+  [
+   1.0,
+   731.25,
+   831.0
+  ],
+  [
+   1.0,
+   710.25,
+   840.75
+  ],
+  [
+   0.0,
+   703.5,
+   847.5
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:52:51",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": false,
+ "endpoint_err_px": 48.25,
+ "start_err_px": 308.53,
+ "pred_start": [
+  1700.0,
+  132.0
+ ],
+ "pred_end": [
+  712.0,
+  800.0
+ ],
+ "pred_path_ate_px": 172.38,
+ "pred_points": [
+  [
+   1700.0,
+   132.0
+  ],
+  [
+   712.0,
+   800.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\": \"drag\", \"points\": [[1700, 132], [712, 800]]}",
+ "latency_s": 50.58,
+ "usage": {
+  "prompt_tokens": 1221,
+  "total_tokens": 5213,
+  "completion_tokens": 3992,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 253
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3967,
+   "text_tokens": 24
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 50.6
+}

@@ -1,0 +1,174 @@
+{
+ "episode_index": 376,
+ "domain": "powerpoint",
+ "task": "Resize top-center Title TextBox_0 starting with 'Speaking engagement metri...' by dragging its bottom right corner to shrink it to 0.70 times its original size.",
+ "gt_start": [
+  1040.0,
+  375.0
+ ],
+ "gt_end": [
+  1311.0,
+  385.0
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   1040.0,
+   375.0
+  ],
+  [
+   1.0,
+   1040.0,
+   375.0
+  ],
+  [
+   1.0,
+   1040.0,
+   375.0
+  ],
+  [
+   1.0,
+   1561.0,
+   416.0
+  ],
+  [
+   1.0,
+   1311.0,
+   385.0
+  ],
+  [
+   1.0,
+   1311.0,
+   385.0
+  ],
+  [
+   1.0,
+   1561.0,
+   416.0
+  ],
+  [
+   1.0,
+   1536.0,
+   412.8999938964844
+  ],
+  [
+   1.0,
+   1511.0,
+   409.79998779296875
+  ],
+  [
+   1.0,
+   1511.0,
+   409.79998779296875
+  ],
+  [
+   1.0,
+   1486.0,
+   406.70001220703125
+  ],
+  [
+   1.0,
+   1461.0,
+   403.6000061035156
+  ],
+  [
+   1.0,
+   1436.0,
+   400.5
+  ],
+  [
+   1.0,
+   1436.0,
+   400.5
+  ],
+  [
+   1.0,
+   1411.0,
+   397.3999938964844
+  ],
+  [
+   1.0,
+   1386.0,
+   394.29998779296875
+  ],
+  [
+   1.0,
+   1361.0,
+   391.20001220703125
+  ],
+  [
+   1.0,
+   1361.0,
+   391.20001220703125
+  ],
+  [
+   1.0,
+   1336.0,
+   388.1000061035156
+  ],
+  [
+   1.0,
+   1311.0,
+   385.0
+  ],
+  [
+   0.0,
+   1311.0,
+   385.0
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:46:22",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": true,
+ "endpoint_err_px": 3.61,
+ "start_err_px": 520.18,
+ "pred_start": [
+  1559.0,
+  410.0
+ ],
+ "pred_end": [
+  1309.0,
+  382.0
+ ],
+ "pred_path_ate_px": 4.66,
+ "pred_points": [
+  [
+   1559.0,
+   410.0
+  ],
+  [
+   1309.0,
+   382.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\": \"drag\", \"points\": [[1559, 410], [1309, 382]]}",
+ "latency_s": 11.07,
+ "usage": {
+  "prompt_tokens": 1239,
+  "total_tokens": 2527,
+  "completion_tokens": 1288,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 271
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1262,
+   "text_tokens": 25
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 11.1
+}

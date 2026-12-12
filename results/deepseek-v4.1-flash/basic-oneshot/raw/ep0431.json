@@ -1,0 +1,174 @@
+{
+ "episode_index": 431,
+ "domain": "powerpoint",
+ "task": "Resize top-center Title TextBox_0 starting with 'Agenda' by dragging its bottom border to make it shorter by scaling its height to 0.60 times its original.",
+ "gt_start": [
+  686.0,
+  344.0
+ ],
+ "gt_end": [
+  814.0,
+  353.3999938964844
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   686.0,
+   344.0
+  ],
+  [
+   1.0,
+   686.0,
+   344.0
+  ],
+  [
+   1.0,
+   686.0,
+   344.0
+  ],
+  [
+   1.0,
+   814.0,
+   421.0
+  ],
+  [
+   1.0,
+   814.0,
+   353.3999938964844
+  ],
+  [
+   1.0,
+   814.0,
+   353.3999938964844
+  ],
+  [
+   1.0,
+   814.0,
+   421.0
+  ],
+  [
+   1.0,
+   814.0,
+   414.239990234375
+  ],
+  [
+   1.0,
+   814.0,
+   407.4800109863281
+  ],
+  [
+   1.0,
+   814.0,
+   407.4800109863281
+  ],
+  [
+   1.0,
+   814.0,
+   400.7200012207031
+  ],
+  [
+   1.0,
+   814.0,
+   393.9599914550781
+  ],
+  [
+   1.0,
+   814.0,
+   387.20001220703125
+  ],
+  [
+   1.0,
+   814.0,
+   387.20001220703125
+  ],
+  [
+   1.0,
+   814.0,
+   380.44000244140625
+  ],
+  [
+   1.0,
+   814.0,
+   373.67999267578125
+  ],
+  [
+   1.0,
+   814.0,
+   366.9200134277344
+  ],
+  [
+   1.0,
+   814.0,
+   366.9200134277344
+  ],
+  [
+   1.0,
+   814.0,
+   360.1600036621094
+  ],
+  [
+   1.0,
+   814.0,
+   353.3999938964844
+  ],
+  [
+   0.0,
+   814.0,
+   353.3999938964844
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:49:02",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": true,
+ "endpoint_err_px": 6.05,
+ "start_err_px": 145.65,
+ "pred_start": [
+  809.0,
+  422.0
+ ],
+ "pred_end": [
+  809.0,
+  350.0
+ ],
+ "pred_path_ate_px": 4.74,
+ "pred_points": [
+  [
+   809.0,
+   422.0
+  ],
+  [
+   809.0,
+   350.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\": \"drag\", \"points\": [[809, 422], [809, 350]]}",
+ "latency_s": 9.12,
+ "usage": {
+  "prompt_tokens": 1240,
+  "total_tokens": 1910,
+  "completion_tokens": 670,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 272
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 646,
+   "text_tokens": 23
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 9.1
+}

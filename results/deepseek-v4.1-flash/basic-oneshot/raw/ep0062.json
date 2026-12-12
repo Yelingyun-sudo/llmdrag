@@ -1,0 +1,174 @@
+{
+ "episode_index": 62,
+ "domain": "desktop",
+ "task": "drag Presentation.docx to DesktopStorage",
+ "gt_start": [
+  494.0,
+  545.0
+ ],
+ "gt_end": [
+  114.0,
+  444.0
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   494.0,
+   545.0
+  ],
+  [
+   1.0,
+   475.0,
+   539.9500122070312
+  ],
+  [
+   1.0,
+   456.0,
+   534.9000244140625
+  ],
+  [
+   1.0,
+   437.0,
+   529.8499755859375
+  ],
+  [
+   1.0,
+   418.0,
+   524.7999877929688
+  ],
+  [
+   1.0,
+   399.0,
+   519.75
+  ],
+  [
+   1.0,
+   380.0,
+   514.7000122070312
+  ],
+  [
+   1.0,
+   361.0,
+   509.6499938964844
+  ],
+  [
+   1.0,
+   342.0,
+   504.6000061035156
+  ],
+  [
+   1.0,
+   323.0,
+   499.54998779296875
+  ],
+  [
+   1.0,
+   304.0,
+   494.5
+  ],
+  [
+   1.0,
+   285.0,
+   489.45001220703125
+  ],
+  [
+   1.0,
+   266.0,
+   484.3999938964844
+  ],
+  [
+   1.0,
+   247.0,
+   479.3500061035156
+  ],
+  [
+   1.0,
+   228.0,
+   474.29998779296875
+  ],
+  [
+   1.0,
+   209.0,
+   469.25
+  ],
+  [
+   1.0,
+   190.0,
+   464.20001220703125
+  ],
+  [
+   1.0,
+   171.0,
+   459.1499938964844
+  ],
+  [
+   1.0,
+   152.0,
+   454.1000061035156
+  ],
+  [
+   1.0,
+   114.0,
+   444.0
+  ],
+  [
+   0.0,
+   114.0,
+   444.0
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:28:35",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": true,
+ "endpoint_err_px": 16.49,
+ "start_err_px": 18.44,
+ "pred_start": [
+  490.0,
+  527.0
+ ],
+ "pred_end": [
+  110.0,
+  428.0
+ ],
+ "pred_path_ate_px": 16.43,
+ "pred_points": [
+  [
+   490.0,
+   527.0
+  ],
+  [
+   110.0,
+   428.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\": \"drag\", \"points\": [[490, 527], [110, 428]]}",
+ "latency_s": 8.27,
+ "usage": {
+  "prompt_tokens": 1210,
+  "total_tokens": 1285,
+  "completion_tokens": 75,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 242
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 51,
+   "text_tokens": 23
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 8.3
+}

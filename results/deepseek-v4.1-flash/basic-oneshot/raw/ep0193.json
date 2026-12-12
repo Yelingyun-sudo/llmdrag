@@ -1,0 +1,182 @@
+{
+ "episode_index": 193,
+ "domain": "captcha",
+ "task": "Solve the drag-and-drop captcha.",
+ "gt_start": [
+  887.0,
+  692.5
+ ],
+ "gt_end": [
+  1046.0,
+  462.5
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   887.0,
+   692.5
+  ],
+  [
+   1.0,
+   894.9500122070312,
+   681.0
+  ],
+  [
+   1.0,
+   902.9000244140625,
+   669.5
+  ],
+  [
+   1.0,
+   910.8499755859375,
+   658.0
+  ],
+  [
+   1.0,
+   918.7999877929688,
+   646.5
+  ],
+  [
+   1.0,
+   926.75,
+   635.0
+  ],
+  [
+   1.0,
+   934.7000122070312,
+   623.5
+  ],
+  [
+   1.0,
+   942.6500244140625,
+   612.0
+  ],
+  [
+   1.0,
+   950.5999755859375,
+   600.5
+  ],
+  [
+   1.0,
+   958.5499877929688,
+   589.0
+  ],
+  [
+   1.0,
+   966.5,
+   577.5
+  ],
+  [
+   1.0,
+   974.4500122070312,
+   566.0
+  ],
+  [
+   1.0,
+   982.4000244140625,
+   554.5
+  ],
+  [
+   1.0,
+   990.3499755859375,
+   543.0
+  ],
+  [
+   1.0,
+   998.2999877929688,
+   531.5
+  ],
+  [
+   1.0,
+   1006.25,
+   520.0
+  ],
+  [
+   1.0,
+   1014.2000122070312,
+   508.5
+  ],
+  [
+   1.0,
+   1022.1500244140625,
+   497.0
+  ],
+  [
+   1.0,
+   1030.0999755859375,
+   485.5
+  ],
+  [
+   1.0,
+   1038.050048828125,
+   474.0
+  ],
+  [
+   0.0,
+   1046.0,
+   462.5
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:35:47",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": false,
+ "endpoint_err_px": 218.01,
+ "start_err_px": 3.91,
+ "pred_start": [
+  884.0,
+  690.0
+ ],
+ "pred_end": [
+  828.0,
+  461.0
+ ],
+ "pred_path_ate_px": 91.43,
+ "pred_points": [
+  [
+   884.0,
+   690.0
+  ],
+  [
+   830.0,
+   460.0
+  ],
+  [
+   887.0,
+   688.0
+  ],
+  [
+   828.0,
+   461.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": true,
+ "clipped": false,
+ "raw_reply": "We need solve slider captcha. Need drag puzzle piece to correct location. Screenshot 1920x1080. Puzzle image area from x≈658 to 1260, y≈360 to 795. There are two slots: first at x≈772-885 y≈408-512, second x≈1000-1115 y≈405-510. Draggable puzzle piece currently x≈837-940 y≈640-739, with center maybe 887,688. Need determine target hole likely first or second? We need drag piece to matching empty spot. Need infer image pattern. Captcha often \"drag slider\" piece into notch. The piece shape has protrusion? We need match background. There are two holes (dark silhouettes) in upper row: left hole at ~830,460 with shape? Right hole at ~1057,460. The draggable piece at ~888,689. Need move to correct empty slot based on image. Which hole matches piece shape/content? Need examine visual.\n\nImage shows abstract 3D blue shapes. Two cutouts are dark transparent? Actually holes show background beneath? The left dark area has a shape: a square with rounded? There is a protrusion/indentation at bottom? Right hole has a shape with an up protrusion? Let's zoom mentally. The puzzle piece itself has a square-shaped translucent overlay? It appears as a light blue translucent piece with a small knob on left? Let's inspect.\n\nWe can use coordinates only. Need provide drag path. Usually simply drag piece center to target center. Need know target. Let's analyze pixels conceptually.\n\nThe draggable piece visible near bottom center at x 837-940 y 640-738. It is a translucent tile with shape: a square with a circular/rounded protrusion on left side? In screenshot, there's a small tab on left at y≈683, and maybe a notch at bottom? The shape overlay: around x839-935, y641-739. There is a small protrusion on left at x830-850, y670-700. And bottom edge maybe notch? Image: piece seems has tab on left side and maybe a concave notch at bottom center. Wait puzzle piece typical: a square with a protruding knob one side and indentation opposite? The draggable itself typically same shape as hole, and holes are cut out.\n\nLet's map holes:\n- Left hole: dark shape x769-887 y404-514. It has a square main body with perhaps an inward notch at bottom? Looking: shape: top edge straight? left edge straight? On bottom edge there is a downward protruding tab? Actually hole appears dark with a bottom tab around x815-840? Hmm.\n- Right hole: x997-1115 y400-510. It appears dark with an upward protruding tab? On top edge at center x1046 there is rectangular notch upwards? Actually image shows at right hole: a square dark area with a small knob protruding upward from top edge? In screenshot, the top edge around x1040 is higher? And bottom edge has a downward protrusion? Let's inspect.\n\nMaybe solution is drag current piece to the left slot because left slot shape matches: piece has left protrusion? Wait current piece has left tab. Hole left? If hole has left tab? Let's zoom mentally. At left hole, its left edge around x772, y413-507 seems rounded/straight; there is an extra tab at bottom? The dark region: large square x770-880, with an extension downward at x808-843, y501-519 (the tab). So left hole has bottom protrusion (tab) not left. Its shape: square with bottom tab. Right hole: square x1002-1110, with an extension upward at x1042-1070? Top? Actually right dark region also has bottom? Let me recall screenshot: left hole looks like square with a bump on bottom (inward?) Maybe the cutout shape is a puzzle piece with a knob on bottom. Right hole looks like square with a knob on left? Hmm.\n\nCurrent piece shape: x838-940 y641-738. It has a small semicircular tab on left side around y681, extending to x827. It also maybe has an indentation on top? Need exact. We can maybe determine by matching content to original background. The correct hole should complete image. We can drag by visual, but no feedback.\n\nCommon slider captcha libraries: a background image with a cutout; the slider piece is at bottom; user drags it to the cutout. There are often multiple decoy holes? Here two dark holes, bu",
+ "latency_s": 56.74,
+ "usage": {
+  "prompt_tokens": 1211,
+  "total_tokens": 9403,
+  "completion_tokens": 8192,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 243
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8192,
+   "text_tokens": 0
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 56.7
+}

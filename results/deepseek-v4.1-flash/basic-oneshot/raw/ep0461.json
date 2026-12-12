@@ -1,0 +1,174 @@
+{
+ "episode_index": 461,
+ "domain": "powerpoint",
+ "task": "Resize center Data points digital background_0 by dragging its left border to make it narrower by scaling its width to 0.80 times its original.",
+ "gt_start": [
+  1148.0,
+  394.0
+ ],
+ "gt_end": [
+  845.5999755859375,
+  396.0
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   1148.0,
+   394.0
+  ],
+  [
+   1.0,
+   1148.0,
+   394.0
+  ],
+  [
+   1.0,
+   1148.0,
+   394.0
+  ],
+  [
+   1.0,
+   643.0,
+   396.0
+  ],
+  [
+   1.0,
+   845.5999755859375,
+   396.0
+  ],
+  [
+   1.0,
+   845.5999755859375,
+   396.0
+  ],
+  [
+   1.0,
+   643.0,
+   396.0
+  ],
+  [
+   1.0,
+   663.260009765625,
+   396.0
+  ],
+  [
+   1.0,
+   683.52001953125,
+   396.0
+  ],
+  [
+   1.0,
+   683.52001953125,
+   396.0
+  ],
+  [
+   1.0,
+   703.780029296875,
+   396.0
+  ],
+  [
+   1.0,
+   724.0399780273438,
+   396.0
+  ],
+  [
+   1.0,
+   744.2999877929688,
+   396.0
+  ],
+  [
+   1.0,
+   744.2999877929688,
+   396.0
+  ],
+  [
+   1.0,
+   764.5599975585938,
+   396.0
+  ],
+  [
+   1.0,
+   784.8200073242188,
+   396.0
+  ],
+  [
+   1.0,
+   805.0800170898438,
+   396.0
+  ],
+  [
+   1.0,
+   805.0800170898438,
+   396.0
+  ],
+  [
+   1.0,
+   825.3400268554688,
+   396.0
+  ],
+  [
+   1.0,
+   845.5999755859375,
+   396.0
+  ],
+  [
+   0.0,
+   845.5999755859375,
+   396.0
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:49:59",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": true,
+ "endpoint_err_px": 6.01,
+ "start_err_px": 505.02,
+ "pred_start": [
+  643.0,
+  390.0
+ ],
+ "pred_end": [
+  846.0,
+  390.0
+ ],
+ "pred_path_ate_px": 5.6,
+ "pred_points": [
+  [
+   643.0,
+   390.0
+  ],
+  [
+   846.0,
+   390.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\": \"drag\", \"points\": [[643, 390], [846, 390]]}",
+ "latency_s": 9.23,
+ "usage": {
+  "prompt_tokens": 1234,
+  "total_tokens": 1755,
+  "completion_tokens": 521,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 266
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 497,
+   "text_tokens": 23
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 9.2
+}

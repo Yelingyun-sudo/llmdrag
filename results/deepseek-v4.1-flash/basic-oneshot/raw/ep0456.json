@@ -1,0 +1,174 @@
+{
+ "episode_index": 456,
+ "domain": "powerpoint",
+ "task": "Resize middle-right Title TextBox_0 starting with 'Basic' by dragging its top border to make it shorter by scaling its height to 0.70 times its original.",
+ "gt_start": [
+  1345.0,
+  539.0
+ ],
+ "gt_end": [
+  1418.0,
+  432.29998779296875
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   1345.0,
+   539.0
+  ],
+  [
+   1.0,
+   1345.0,
+   539.0
+  ],
+  [
+   1.0,
+   1345.0,
+   539.0
+  ],
+  [
+   1.0,
+   1418.0,
+   294.0
+  ],
+  [
+   1.0,
+   1418.0,
+   432.29998779296875
+  ],
+  [
+   1.0,
+   1418.0,
+   432.29998779296875
+  ],
+  [
+   1.0,
+   1418.0,
+   294.0
+  ],
+  [
+   1.0,
+   1418.0,
+   307.8299865722656
+  ],
+  [
+   1.0,
+   1418.0,
+   321.6600036621094
+  ],
+  [
+   1.0,
+   1418.0,
+   321.6600036621094
+  ],
+  [
+   1.0,
+   1418.0,
+   335.489990234375
+  ],
+  [
+   1.0,
+   1418.0,
+   349.32000732421875
+  ],
+  [
+   1.0,
+   1418.0,
+   363.1499938964844
+  ],
+  [
+   1.0,
+   1418.0,
+   363.1499938964844
+  ],
+  [
+   1.0,
+   1418.0,
+   376.9800109863281
+  ],
+  [
+   1.0,
+   1418.0,
+   390.80999755859375
+  ],
+  [
+   1.0,
+   1418.0,
+   404.6400146484375
+  ],
+  [
+   1.0,
+   1418.0,
+   404.6400146484375
+  ],
+  [
+   1.0,
+   1418.0,
+   418.4700012207031
+  ],
+  [
+   1.0,
+   1418.0,
+   432.29998779296875
+  ],
+  [
+   0.0,
+   1418.0,
+   432.29998779296875
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:49:50",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": true,
+ "endpoint_err_px": 3.05,
+ "start_err_px": 258.14,
+ "pred_start": [
+  1420.0,
+  292.0
+ ],
+ "pred_end": [
+  1420.0,
+  430.0
+ ],
+ "pred_path_ate_px": 2.41,
+ "pred_points": [
+  [
+   1420.0,
+   292.0
+  ],
+  [
+   1420.0,
+   430.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\": \"drag\", \"points\": [[1420, 292], [1420, 430]]}",
+ "latency_s": 8.96,
+ "usage": {
+  "prompt_tokens": 1239,
+  "total_tokens": 1591,
+  "completion_tokens": 352,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 271
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 326,
+   "text_tokens": 25
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 9.0
+}

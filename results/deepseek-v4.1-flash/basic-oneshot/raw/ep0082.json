@@ -1,0 +1,181 @@
+{
+ "episode_index": 82,
+ "domain": "premiere",
+ "task": "drag \"Mute\" from Effects panel to the audio portion of \"Houses f[...].mp4\" on Audio Track A1",
+ "gt_start": [
+  74.0,
+  425.0
+ ],
+ "gt_end": [
+  538.0,
+  875.0
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   74.0,
+   425.0
+  ],
+  [
+   1.0,
+   84.0,
+   430.0
+  ],
+  [
+   1.0,
+   146.0,
+   451.0
+  ],
+  [
+   1.0,
+   208.0,
+   481.0
+  ],
+  [
+   1.0,
+   266.0,
+   529.0
+  ],
+  [
+   1.0,
+   308.0,
+   572.0
+  ],
+  [
+   1.0,
+   343.0,
+   611.0
+  ],
+  [
+   1.0,
+   365.0,
+   643.0
+  ],
+  [
+   1.0,
+   393.0,
+   681.0
+  ],
+  [
+   1.0,
+   427.0,
+   717.0
+  ],
+  [
+   1.0,
+   447.0,
+   740.0
+  ],
+  [
+   1.0,
+   475.0,
+   770.0
+  ],
+  [
+   1.0,
+   491.0,
+   791.0
+  ],
+  [
+   1.0,
+   503.0,
+   812.0
+  ],
+  [
+   1.0,
+   510.0,
+   826.0
+  ],
+  [
+   1.0,
+   516.0,
+   842.0
+  ],
+  [
+   1.0,
+   527.0,
+   861.0
+  ],
+  [
+   1.0,
+   536.0,
+   873.0
+  ],
+  [
+   1.0,
+   538.0,
+   875.0
+  ],
+  [
+   0.0,
+   538.0,
+   875.0
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:29:11",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": false,
+ "endpoint_err_px": 615.8,
+ "start_err_px": 74.03,
+ "pred_start": [
+  16.0,
+  471.0
+ ],
+ "pred_end": [
+  55.0,
+  493.0
+ ],
+ "pred_path_ate_px": 67.12,
+ "pred_points": [
+  [
+   16.0,
+   471.0
+  ],
+  [
+   17.0,
+   471.0
+  ],
+  [
+   55.0,
+   493.0
+  ],
+  [
+   55.0,
+   471.0
+  ],
+  [
+   55.0,
+   493.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": true,
+ "clipped": false,
+ "raw_reply": "We need complete drag task. Need infer coordinates. Need drag \"Mute\" from Effects panel to audio portion of \"Houses f[...].mp4\" on Audio Track A1.\n\nNeed identify Mute effect in Effects panel. The screenshot shows Effects panel left. List categories with disclosure triangles. Visible items include Audio Effects expanded, with subcategories. Need locate \"Mute\"? I can inspect screenshot. Left panel columns Effects/Framio? Actually tabs Effects, Frame.io, Libraries, Events. Under Effects, list starting Presets, Lumetri Presets, Audio Effects, etc. Audio Effects expanded? It shows \"Audio Effects\" row with triangle down? Under it: Amplitude and Compression, Delay and Echo, Filter and EQ, Modulation, Noise Reduction/Restoration, Reverb, Special, Stereo Imagery, Time and Pitch, Balance, Binauralizer - Ambisonics, Panner - Ambisonics, Volume, Audio Transitions, Video Effects, Adjust, Extract, Levels, Lighting Effects, ProcAmp, Ripple & Sharpen. Hmm Mute might be an effect under Audio Effects maybe \"Volume\" contains mute? In Premiere, \"Mute\" is a built-in effect under Audio Effects > Volume? Actually Adobe Premiere has \"Volume\" effect and \"Mute\" effect? There is \"Mute\" audio effect maybe under Audio Effects. Could be a row \"Mute\" maybe not visible due scroll. Need maybe scroll? The panel list currently shows many. We can search? No search box. Maybe \"Mute\" is in Audio Effects list but not visible? Let's recall Premiere Pro Audio Effects include: Amplify, Bass, Channel Volume, DeEsser, DeHummer, DeNoise, DeReverb, Dynamics, Dynamics Processing, EQ, FFT Filter, Highpass, Lowpass, Mastering, Multiband Compressor, Notch, Parametric EQ, Phaser, Pitch Shifter, Reverb, Scientific Filter, Spectral Frequency Display, Stereo Expander, Tube-modeled Compressor, Vocal Enhancer, Volume, etc. \"Mute\" is not an audio effect? There is \"Mute\" track button, but effect? Maybe \"Mute\" in Effects panel under Video Effects? Wait in Premiere there is \"Mute\" effect under Audio Effects? I know there is \"Mute\" in the Audio Effects category? Let's check memory: Premiere Pro audio effects list includes \"Volume\" (with level). There's \"Mute\" maybe under Audio Effects? Yes I think there is \"Mute\" effect that mutes audio.\n\nScreenshot left panel showing row \"Volume\" at y ~431, and below \"Audio Transitions\". No \"Mute\" visible. It might be above \"Volume\" maybe hidden? Let's map rows:\n- Presets y130\n- Lumetri Presets y152\n- Audio Effects y176 (expanded)\n- Amplitude and Compression y197\n- Delay and Echo y219\n- Filter and EQ y243\n- Modulation y266\n- Noise Reduction/Restoration y288\n- Reverb y310\n- Special y333\n- Stereo Imagery y356\n- Time and Pitch y380\n- Balance y404\n- Binauralizer - Ambisonics y427\n- Panner - Ambisonics y448? Actually row y449 maybe \"Panner - Ambisonics\"\n- Volume y471? Wait screenshot coordinates? Let's use displayed pixel. Left panel from x0-478, y95-645. Rows at ~123, 145, 167 etc. In screenshot, row \"Binauralizer - Ambisonics\" at y428, \"Panner - Ambisonics\" at y449, \"Volume\" at y472. Then \"Audio Transitions\" at y493. Hmm my earlier list based on text: After Stereo Imagery, Time and Pitch, Balance, Binauralizer - Ambisonics, Panner - Ambisonics, Volume. Need Mute maybe under Volume? Not visible because group collapsed? The \"Volume\" row has a triangle? It appears no child? There may be hidden effect Mute beneath Volume? But Volume row y470 no expanded children. Could be Mute is above Volume but not shown? Maybe because list scrolled? Actually row at 449 \"Panner - Ambisonics\", row 471 \"Volume\", then Audio Transitions 494. Mute could be under Audio Effects sorted alphabetically? It would appear between Modulation and Noise? Alphabetically: Amplitude, Delay, Filter, Modulation, Noise, Reverb, Special, Stereo, Time, Balance, Binauralizer, Panner, Volume? Hmm not alphabetical due categories? \"Mute\" maybe inside \"Volume\" effect? In Premiere, Effects panel has \"Audio Effects\" > \"Volume\" > \"Mute\"? Wait sub-effect? Let's recall: In Premiere, \"Volume\" effect may have",
+ "latency_s": 49.32,
+ "usage": {
+  "prompt_tokens": 1231,
+  "total_tokens": 9423,
+  "completion_tokens": 8192,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 263
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8192,
+   "text_tokens": 0
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 49.3
+}

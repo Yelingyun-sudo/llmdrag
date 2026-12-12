@@ -1,0 +1,25 @@
+# 评测配置（被 vlm_drag_eval/config.py 的默认值兜底，缺谁用谁）
+
+data:
+  dex_root: /opt/paper/data/dex               # 上游 meta（domain_map / tasks，已有）
+  subset_root: /opt/paper/data/dex_stride100  # 我们抽取的 100 集存储
+  hf_dataset: h-siyuan/ScreenDrag
+  temp_download_dir: /opt/paper/data/.downloads
+  local_parquet: /opt/paper/data/dex/data/chunk-000/file-000.parquet
+
+sampling:
+  method: stride        # first | stride | random
+  domains: [captcha, premiere, desktop, powerpoint, handwriting]
+  n_per_domain: 20
+  stride: 5             # 101 条/域 -> 取 0,5,10,...,95，覆盖两个采集批次与全部子类型
+  offset: 0
+  seed: 0
+
+eval:
+  threshold_px: 20.0    # 论文与 ShowUI-pi 复现一致的端点成功阈值
+  action_w: 1920.0
+  action_h: 1080.0
+  prompt: basic         # run_eval.py 可用 --prompt cot 覆盖
+  max_corrective_retries: 1
+  request_interval_s: 0.5
+  max_image_edge: null  # null = 原图(1920x1080 PNG)直发；数字则等比缩到最长边

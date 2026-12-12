@@ -1,0 +1,174 @@
+{
+ "episode_index": 416,
+ "domain": "powerpoint",
+ "task": "Resize top-center Title TextBox_0 starting with 'Agenda' by dragging its bottom left corner to shrink it to 0.80 times its original size.",
+ "gt_start": [
+  767.0,
+  399.0
+ ],
+ "gt_end": [
+  873.0,
+  387.0
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   767.0,
+   399.0
+  ],
+  [
+   1.0,
+   767.0,
+   399.0
+  ],
+  [
+   1.0,
+   767.0,
+   399.0
+  ],
+  [
+   1.0,
+   689.0,
+   415.0
+  ],
+  [
+   1.0,
+   873.0,
+   387.0
+  ],
+  [
+   1.0,
+   873.0,
+   387.0
+  ],
+  [
+   1.0,
+   689.0,
+   415.0
+  ],
+  [
+   1.0,
+   707.4000244140625,
+   412.20001220703125
+  ],
+  [
+   1.0,
+   725.7999877929688,
+   409.3999938964844
+  ],
+  [
+   1.0,
+   725.7999877929688,
+   409.3999938964844
+  ],
+  [
+   1.0,
+   744.2000122070312,
+   406.6000061035156
+  ],
+  [
+   1.0,
+   762.5999755859375,
+   403.79998779296875
+  ],
+  [
+   1.0,
+   781.0,
+   401.0
+  ],
+  [
+   1.0,
+   781.0,
+   401.0
+  ],
+  [
+   1.0,
+   799.4000244140625,
+   398.20001220703125
+  ],
+  [
+   1.0,
+   817.7999877929688,
+   395.3999938964844
+  ],
+  [
+   1.0,
+   836.2000122070312,
+   392.6000061035156
+  ],
+  [
+   1.0,
+   836.2000122070312,
+   392.6000061035156
+  ],
+  [
+   1.0,
+   854.5999755859375,
+   389.79998779296875
+  ],
+  [
+   1.0,
+   873.0,
+   387.0
+  ],
+  [
+   0.0,
+   873.0,
+   387.0
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:48:29",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": true,
+ "endpoint_err_px": 7.28,
+ "start_err_px": 81.3,
+ "pred_start": [
+  686.0,
+  406.0
+ ],
+ "pred_end": [
+  871.0,
+  380.0
+ ],
+ "pred_path_ate_px": 8.35,
+ "pred_points": [
+  [
+   686.0,
+   406.0
+  ],
+  [
+   871.0,
+   380.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\": \"drag\", \"points\": [[686, 406], [871, 380]]}",
+ "latency_s": 6.46,
+ "usage": {
+  "prompt_tokens": 1237,
+  "total_tokens": 1581,
+  "completion_tokens": 344,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 269
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 320,
+   "text_tokens": 23
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 6.5
+}

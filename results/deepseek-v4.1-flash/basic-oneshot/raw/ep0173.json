@@ -1,0 +1,418 @@
+{
+ "episode_index": 173,
+ "domain": "captcha",
+ "task": "Solve the rotate captcha.",
+ "gt_start": [
+  696.0,
+  789.5
+ ],
+ "gt_end": [
+  755.2222290039062,
+  789.5
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   696.0,
+   789.5
+  ],
+  [
+   1.0,
+   698.9611206054688,
+   789.5
+  ],
+  [
+   1.0,
+   701.9222412109375,
+   789.5
+  ],
+  [
+   1.0,
+   704.8833618164062,
+   789.5
+  ],
+  [
+   1.0,
+   707.8444213867188,
+   789.5
+  ],
+  [
+   1.0,
+   710.8055419921875,
+   789.5
+  ],
+  [
+   1.0,
+   713.7666625976562,
+   789.5
+  ],
+  [
+   1.0,
+   716.727783203125,
+   789.5
+  ],
+  [
+   1.0,
+   719.6889038085938,
+   789.5
+  ],
+  [
+   1.0,
+   722.6500244140625,
+   789.5
+  ],
+  [
+   1.0,
+   725.611083984375,
+   789.5
+  ],
+  [
+   1.0,
+   728.5722045898438,
+   789.5
+  ],
+  [
+   1.0,
+   731.5333251953125,
+   789.5
+  ],
+  [
+   1.0,
+   734.4944458007812,
+   789.5
+  ],
+  [
+   1.0,
+   737.45556640625,
+   789.5
+  ],
+  [
+   1.0,
+   740.4166870117188,
+   789.5
+  ],
+  [
+   1.0,
+   743.3778076171875,
+   789.5
+  ],
+  [
+   1.0,
+   746.3388671875,
+   789.5
+  ],
+  [
+   1.0,
+   749.2999877929688,
+   789.5
+  ],
+  [
+   1.0,
+   752.2611083984375,
+   789.5
+  ],
+  [
+   0.0,
+   755.2222290039062,
+   789.5
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:33:43",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": false,
+ "endpoint_err_px": 386.49,
+ "start_err_px": 355.64,
+ "pred_start": [
+  837.0,
+  463.0
+ ],
+ "pred_end": [
+  1080.0,
+  580.0
+ ],
+ "pred_path_ate_px": 338.3,
+ "pred_points": [
+  [
+   837.0,
+   463.0
+  ],
+  [
+   960.0,
+   557.0
+  ],
+  [
+   960.0,
+   548.0
+  ],
+  [
+   960.0,
+   455.0
+  ],
+  [
+   1064.0,
+   558.0
+  ],
+  [
+   960.0,
+   660.0
+  ],
+  [
+   858.0,
+   558.0
+  ],
+  [
+   960.0,
+   558.0
+  ],
+  [
+   960.0,
+   458.0
+  ],
+  [
+   960.0,
+   450.0
+  ],
+  [
+   960.0,
+   470.0
+  ],
+  [
+   940.0,
+   445.0
+  ],
+  [
+   960.0,
+   475.0
+  ],
+  [
+   960.0,
+   658.0
+  ],
+  [
+   860.0,
+   558.0
+  ],
+  [
+   850.0,
+   558.0
+  ],
+  [
+   1060.0,
+   558.0
+  ],
+  [
+   1015.0,
+   580.0
+  ],
+  [
+   880.0,
+   555.0
+  ],
+  [
+   850.0,
+   560.0
+  ],
+  [
+   960.0,
+   409.0
+  ],
+  [
+   960.0,
+   458.0
+  ],
+  [
+   960.0,
+   440.0
+  ],
+  [
+   960.0,
+   470.0
+  ],
+  [
+   950.0,
+   455.0
+  ],
+  [
+   930.0,
+   430.0
+  ],
+  [
+   980.0,
+   470.0
+  ],
+  [
+   940.0,
+   470.0
+  ],
+  [
+   1000.0,
+   440.0
+  ],
+  [
+   960.0,
+   557.0
+  ],
+  [
+   1080.0,
+   570.0
+  ],
+  [
+   913.0,
+   505.0
+  ],
+  [
+   900.0,
+   550.0
+  ],
+  [
+   994.0,
+   570.0
+  ],
+  [
+   960.0,
+   456.0
+  ],
+  [
+   960.0,
+   440.0
+  ],
+  [
+   960.0,
+   470.0
+  ],
+  [
+   940.0,
+   470.0
+  ],
+  [
+   950.0,
+   440.0
+  ],
+  [
+   1061.0,
+   557.0
+  ],
+  [
+   1080.0,
+   557.0
+  ],
+  [
+   1040.0,
+   557.0
+  ],
+  [
+   1010.0,
+   570.0
+  ],
+  [
+   1090.0,
+   570.0
+  ],
+  [
+   960.0,
+   658.0
+  ],
+  [
+   960.0,
+   675.0
+  ],
+  [
+   960.0,
+   640.0
+  ],
+  [
+   859.0,
+   557.0
+  ],
+  [
+   840.0,
+   557.0
+  ],
+  [
+   880.0,
+   557.0
+  ],
+  [
+   900.0,
+   550.0
+  ],
+  [
+   888.0,
+   486.0
+  ],
+  [
+   1029.0,
+   631.0
+  ],
+  [
+   900.0,
+   550.0
+  ],
+  [
+   870.0,
+   550.0
+  ],
+  [
+   900.0,
+   450.0
+  ],
+  [
+   900.0,
+   550.0
+  ],
+  [
+   940.0,
+   440.0
+  ],
+  [
+   994.0,
+   570.0
+  ],
+  [
+   1060.0,
+   570.0
+  ],
+  [
+   1070.0,
+   570.0
+  ],
+  [
+   980.0,
+   550.0
+  ],
+  [
+   1080.0,
+   580.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": true,
+ "clipped": false,
+ "raw_reply": "We need solve rotate captcha. Need drag slider. Screenshot: modal center. Slider handle blue circle at x ~702 y784. Track from x 702 to 1258, y784. Text \"向右滑动旋转图片\" = slide right to rotate image. Need probably drag handle to right matching angle. But we don't know target orientation? The image shows circular image with an overlay circle maybe rotated? Captcha likely \"rotate to complete image\": drag slider right rotates image until correct. Need infer from screenshot how much. The image appears a sphere-like circular collage; inner circle maybe a notch? There's a faint inner circle arc? Hmm.\n\nTypical \"旋转验证码\" slider captcha: drag slider to rotate image to upright. The image is already circular and maybe rotated; need match. Screenshot shows background circle comprised of colored 3D spheres. There is an overlay lighter circle? Let's inspect: At center, large circle with image. There appears a thin outline inner circle from about (837,463) radius ~123? Actually outer image circle center maybe 960,557 r149. There is a faint circular outline around center? This is likely a rotating inner disk? Wait.\n\nIn rotate captcha, you see a circular image rotated by arbitrary angle; need rotate it back by dragging slider. The displayed image is a circular crop; no obvious correct orientation unless image content has natural orientation. The image could be abstract 3D spheres, hard. But maybe task is simple: slider position should correspond to a rotation angle. Could be initial angle random; correct angle maybe known by visual alignment with a gap? Let's analyze image.\n\nModal center 615-1303 x, 285-855 y. Slider track y784, handle at x702. Circle image center around (960,557), radius 149. It seems the image has an inner ring/circle centered at (960,548) radius ~103, maybe representing the \"puzzle\" overlay? Let me look closely. We have a large blue/purple sphere collection. There is an inner faint circular contour from x~846 to 1074 and y~454 to 650. Could be a dark circle overlay segment, possibly a rotating piece? Actually on top, there is a transparent circle with border? It looks like a white circle outline? At top center, x~942 y461 etc. Hmm.\n\nMaybe the captcha displays two concentric images: outer background and inner circle rotates? The text \"向右滑动旋转图片\" suggests slider rotates the entire image. Usually goal is to rotate the image to the correct angle. The correct angle might be apparent if image has a notch/direction marker. The abstract 3D spheres maybe a \"rotated image\" but may not have obvious up direction. However, perhaps the inner circle is a translucent \"mask\" and the image within is rotated; dragging slider rotates it to align with the outer? Wait.\n\nLet's search memory: Chinese rotating captcha examples. They present a circular image which is rotated randomly. Below a slider. The user drags slider to rotate the image so that it matches original orientation. It's hard for humans too but image likely has recognizable orientation. In this screenshot, the image is an abstract pattern of balls; could be from a known dataset where the correct orientation is \"upright\". We need infer correct rotation angle maybe by aligning features to some template? There is no target ghost.\n\nMaybe the overlay inner circle is actually a handle? Actually there is a white ring outline around the central 200px area, which could be a \"mask\" cutout or the image's border? Outer circle r149. Inner circle r102. Perhaps the image is composed of two layers: the main large image and a smaller \"control\" disk? Maybe dragging slider rotates the inner disk relative to outer? But text says rotate image.\n\nLook at center: Blue/purple balls. There is a circular boundary at r~100, noticeably darker/transparent? Inside: light blue ball at x870 y556? purple at x994 y570? etc. Outer ring: purple/blue balls. Could be the central disk is offset/rotated? If it were the puzzle, the correct arrangement would align central disk with outer background to form a coherent image. In such c",
+ "latency_s": 50.85,
+ "usage": {
+  "prompt_tokens": 1209,
+  "total_tokens": 9401,
+  "completion_tokens": 8192,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 241
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8192,
+   "text_tokens": 0
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 50.9
+}

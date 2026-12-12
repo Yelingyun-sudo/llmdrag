@@ -1,0 +1,190 @@
+{
+ "episode_index": 479,
+ "domain": "premiere",
+ "task": "Drag Vertical Flip under Effects\\Video Effects\\Transform\\ into Great forest.mp4",
+ "gt_start": [
+  1738.5,
+  939.75
+ ],
+ "gt_end": [
+  643.5,
+  774.75
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   1738.5,
+   939.75
+  ],
+  [
+   1.0,
+   1656.0,
+   930.75
+  ],
+  [
+   1.0,
+   1507.5,
+   911.25
+  ],
+  [
+   1.0,
+   1404.75,
+   900.0
+  ],
+  [
+   1.0,
+   1335.75,
+   889.5
+  ],
+  [
+   1.0,
+   1254.0,
+   874.5
+  ],
+  [
+   1.0,
+   1167.75,
+   857.25
+  ],
+  [
+   1.0,
+   1081.5,
+   842.25
+  ],
+  [
+   1.0,
+   1025.25,
+   831.75
+  ],
+  [
+   1.0,
+   980.25,
+   825.0
+  ],
+  [
+   1.0,
+   931.5,
+   816.75
+  ],
+  [
+   1.0,
+   888.75,
+   809.25
+  ],
+  [
+   1.0,
+   843.0,
+   802.5
+  ],
+  [
+   1.0,
+   804.75,
+   796.5
+  ],
+  [
+   1.0,
+   765.75,
+   790.5
+  ],
+  [
+   1.0,
+   728.25,
+   785.25
+  ],
+  [
+   1.0,
+   707.25,
+   783.75
+  ],
+  [
+   1.0,
+   690.75,
+   781.5
+  ],
+  [
+   1.0,
+   675.0,
+   778.5
+  ],
+  [
+   1.0,
+   657.75,
+   777.0
+  ],
+  [
+   0.0,
+   643.5,
+   774.75
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:51:59",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": false,
+ "endpoint_err_px": 218.34,
+ "start_err_px": 644.55,
+ "pred_start": [
+  1660.0,
+  300.0
+ ],
+ "pred_end": [
+  800.0,
+  927.0
+ ],
+ "pred_path_ate_px": 258.04,
+ "pred_points": [
+  [
+   1660.0,
+   300.0
+  ],
+  [
+   1450.0,
+   460.0
+  ],
+  [
+   1200.0,
+   630.0
+  ],
+  [
+   980.0,
+   790.0
+  ],
+  [
+   840.0,
+   890.0
+  ],
+  [
+   800.0,
+   927.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\": \"drag\", \"points\": [[1660, 300], [1450, 460], [1200, 630], [980, 790], [840, 890], [800, 927]]}",
+ "latency_s": 21.36,
+ "usage": {
+  "prompt_tokens": 1220,
+  "total_tokens": 3770,
+  "completion_tokens": 2550,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 252
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2499,
+   "text_tokens": 50
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 21.4
+}

@@ -1,0 +1,169 @@
+{
+ "episode_index": 137,
+ "domain": "premiere",
+ "task": "drag timeline horizontal scrollbar to scroll horizontally to view the last clip on Video Track V1 at center of the timeline",
+ "gt_start": [
+  521.0,
+  994.0
+ ],
+ "gt_end": [
+  552.0,
+  996.0
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   521.0,
+   994.0
+  ],
+  [
+   1.0,
+   524.0,
+   994.0
+  ],
+  [
+   1.0,
+   525.0,
+   994.0
+  ],
+  [
+   1.0,
+   527.0,
+   994.0
+  ],
+  [
+   1.0,
+   528.0,
+   994.0
+  ],
+  [
+   1.0,
+   529.0,
+   994.0
+  ],
+  [
+   1.0,
+   531.0,
+   994.0
+  ],
+  [
+   1.0,
+   533.0,
+   994.0
+  ],
+  [
+   1.0,
+   536.0,
+   994.0
+  ],
+  [
+   1.0,
+   538.0,
+   994.0
+  ],
+  [
+   1.0,
+   539.0,
+   994.0
+  ],
+  [
+   1.0,
+   540.0,
+   995.0
+  ],
+  [
+   1.0,
+   543.0,
+   995.0
+  ],
+  [
+   1.0,
+   544.0,
+   995.0
+  ],
+  [
+   1.0,
+   546.0,
+   995.0
+  ],
+  [
+   1.0,
+   548.0,
+   996.0
+  ],
+  [
+   1.0,
+   550.0,
+   996.0
+  ],
+  [
+   1.0,
+   551.0,
+   996.0
+  ],
+  [
+   1.0,
+   552.0,
+   996.0
+  ],
+  [
+   0.0,
+   552.0,
+   996.0
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:32:09",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": false,
+ "endpoint_err_px": 998.07,
+ "start_err_px": 21.47,
+ "pred_start": [
+  540.0,
+  984.0
+ ],
+ "pred_end": [
+  1550.0,
+  984.0
+ ],
+ "pred_path_ate_px": 504.06,
+ "pred_points": [
+  [
+   540.0,
+   984.0
+  ],
+  [
+   1550.0,
+   984.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\": \"drag\", \"points\": [[540, 984], [1550, 984]]}",
+ "latency_s": 9.22,
+ "usage": {
+  "prompt_tokens": 1227,
+  "total_tokens": 1648,
+  "completion_tokens": 421,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 259
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 396,
+   "text_tokens": 24
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 9.2
+}

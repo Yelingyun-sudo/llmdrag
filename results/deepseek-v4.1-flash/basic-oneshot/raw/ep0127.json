@@ -1,0 +1,169 @@
+{
+ "episode_index": 127,
+ "domain": "premiere",
+ "task": "drag \"Mars_001\" from Project panel to the playhead position on Video Track V2",
+ "gt_start": [
+  151.0,
+  819.0
+ ],
+ "gt_end": [
+  601.0,
+  753.0
+ ],
+ "gt_actions": [
+  [
+   1.0,
+   151.0,
+   819.0
+  ],
+  [
+   1.0,
+   171.0,
+   819.0
+  ],
+  [
+   1.0,
+   210.0,
+   822.0
+  ],
+  [
+   1.0,
+   248.0,
+   823.0
+  ],
+  [
+   1.0,
+   276.0,
+   824.0
+  ],
+  [
+   1.0,
+   301.0,
+   824.0
+  ],
+  [
+   1.0,
+   335.0,
+   823.0
+  ],
+  [
+   1.0,
+   371.0,
+   820.0
+  ],
+  [
+   1.0,
+   399.0,
+   816.0
+  ],
+  [
+   1.0,
+   432.0,
+   813.0
+  ],
+  [
+   1.0,
+   487.0,
+   810.0
+  ],
+  [
+   1.0,
+   538.0,
+   807.0
+  ],
+  [
+   1.0,
+   578.0,
+   802.0
+  ],
+  [
+   1.0,
+   599.0,
+   798.0
+  ],
+  [
+   1.0,
+   605.0,
+   791.0
+  ],
+  [
+   1.0,
+   606.0,
+   777.0
+  ],
+  [
+   1.0,
+   606.0,
+   766.0
+  ],
+  [
+   1.0,
+   606.0,
+   755.0
+  ],
+  [
+   1.0,
+   601.0,
+   753.0
+  ],
+  [
+   0.0,
+   601.0,
+   753.0
+  ]
+ ],
+ "model": "deepseek-v4.1-flash",
+ "prompt": "basic",
+ "protocol": "oneshot",
+ "timestamp": "2026-11-15 16:31:40",
+ "sent_image": {
+  "w": 1920,
+  "h": 1080,
+  "resized": false
+ },
+ "status": "ok",
+ "failure_mode": null,
+ "success": true,
+ "endpoint_err_px": 18.03,
+ "start_err_px": 20.4,
+ "pred_start": [
+  131.0,
+  815.0
+ ],
+ "pred_end": [
+  591.0,
+  738.0
+ ],
+ "pred_path_ate_px": 19.21,
+ "pred_points": [
+  [
+   131.0,
+   815.0
+  ],
+  [
+   591.0,
+   738.0
+  ]
+ ],
+ "action_declared": "drag",
+ "loose_parse": false,
+ "clipped": false,
+ "raw_reply": "{\"action\": \"drag\", \"points\": [[131, 815], [591, 738]]}",
+ "latency_s": 7.07,
+ "usage": {
+  "prompt_tokens": 1223,
+  "total_tokens": 1488,
+  "completion_tokens": 265,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 968,
+   "text_tokens": 255
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 241,
+   "text_tokens": 23
+  }
+ },
+ "corrective_retries": 0,
+ "elapsed_s": 7.1
+}
